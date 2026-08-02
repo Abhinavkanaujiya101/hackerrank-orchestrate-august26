@@ -1,0 +1,13 @@
+{
+  "vn_001": "Hey, just following up on the design files when you get a chance.",
+  "vn_002": "Can you please check the production server logs immediately? The API is throwing 500 errors.",
+  "vn_003": "Hi, calling to confirm our appointment for tomorrow at 4 PM.",
+  "vn_009": "Hey, are you free for a quick call right now?",
+  "vn_012": "Hi, checking if you received the documents sent earlier.",
+  "vn_006": "Hey mom, just reached home. Will call you back in 10 minutes.",
+  "vn_008": "Please forward the payment receipt for reconciliation.",
+  "vn_014": "Emergency alert regarding your card ending in 4092.",
+  "vn_005": "Please listen to this urgent voice note regarding your account status.",
+  "vn_004": "Hey team, the meeting link has been updated. Please join the new room.",
+  "vn_007": "Quick update on the project timeline, we are on track for Friday release."
+}
